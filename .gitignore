@@ -1,0 +1,11 @@
+token.txt
+*.token
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+build/
+dist/
+*.spec
+.ag_buf.txt
